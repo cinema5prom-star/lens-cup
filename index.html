@@ -1,0 +1,23 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="robots" content="noindex"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Lens cup landing pages</title>
+<meta name="claude:search" content="Four phone landing pages for a coffee cup shaped like a camera lens, to compare and pick one. Tabs switch between Barrel (black lens body), Pour (white with a line of coffee), Film (orange film strip) and Gift (blue wrapping and red ribbon). Each is one long Arabic page ending in a cash-on-delivery order form. Also: product page, one-page store, e-commerce mockups.">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#151517);--ink:light-dark(#111,#f4f4f4);--ln:light-dark(#d9d9dc,#3a3a3f)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}html,body{height:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:600 16px/1.3 system-ui,sans-serif;display:flex;flex-direction:column}
+h1{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+nav{flex:none;display:grid;grid-template-columns:repeat(4,1fr);border-bottom:1px solid var(--ln);width:100%;max-width:520px;margin:auto}
+nav a{display:flex;align-items:center;justify-content:center;gap:7px;height:48px;color:inherit;text-decoration:none;border-bottom:4px solid transparent}
+nav i{width:13px;height:13px;border-radius:50%;background:var(--c);border:3px solid var(--d);flex:none}
+nav a[aria-current]{border-color:currentColor}a:focus-visible{outline:3px solid #2f6bff;outline-offset:-3px}
+main{flex:1;min-height:0;display:flex;justify-content:center}
+iframe{border:0;width:100%;max-width:480px;height:100%;display:none;background:var(--bg)}iframe.on{display:block}
+@media(min-width:1360px){nav{max-width:none;border:0}main{gap:0}iframe{display:block;flex:1;max-width:none;border-inline-end:1px solid var(--ln)}nav a[aria-current]{border-color:transparent}}
+</style></head><body><h1>Four landing pages for the lens cup</h1>
+<nav><a href="#barrel" style="--c:#e0261c;--d:#141517"><i></i>Barrel</a><a href="#pour" style="--c:#f5e51b;--d:#4a1f0e"><i></i>Pour</a><a href="#film" style="--c:#fff1e0;--d:#f4811f"><i></i>Film</a><a href="#gift" style="--c:#ea2419;--d:#3448d6"><i></i>Gift</a></nav>
+<main><iframe id="barrel-f" data-src="barrel.html" title="Barrel"></iframe><iframe id="pour-f" data-src="pour.html" title="Pour"></iframe><iframe id="film-f" data-src="film.html" title="Film"></iframe><iframe id="gift-f" data-src="gift.html" title="Gift"></iframe></main>
+<script>{
+const ids=['barrel','pour','film','gift'],wide=matchMedia('(min-width:1360px)'),load=f=>{if(!f.src)f.src=f.dataset.src};
+function show(){const h=location.hash.slice(1),k=ids.includes(h)?h:'barrel';for(const i of ids){const f=document.getElementById(i+'-f'),a=document.querySelector(`a[href="#${i}"]`),on=i===k;f.classList.toggle('on',on);on?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current');if(on||wide.matches)load(f)}}
+addEventListener('hashchange',show);wide.addEventListener('change',show);show();
+}</script></body></html>

@@ -1,0 +1,55 @@
+<!DOCTYPE html><html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="robots" content="noindex"><meta name="viewport" content="width=device-width,initial-scale=1"><title>كأس العدسة</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lalezar&family=Vazirmatn:wght@400;600;800&display=swap"><link rel="stylesheet" href="shop.css">
+<style>
+/* The page is wrapping paper; one ribbon runs its full length and ties at the order tag */
+:root{color-scheme:light;--bl:#3448d6;--dk:#1c2a9c;--rd:#ea2419;--f-ink:#141a4a;--f-field:#fff;--f-line:#9aa2d8;--f-accent:var(--rd);--f-on:#fff;--f-err:#b3170c;--f-r:14px;--f-focus:#ffd02e}
+html{background:var(--dk)}
+body{color:#fff;font-family:Vazirmatn,Tahoma,sans-serif;background:var(--bl) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='120' fill='none' stroke='%234a5de6' stroke-width='3'%3E%3Cg id='a'%3E%3Ccircle cx='30' cy='30' r='17'/%3E%3Cpath d='M30 13l9 15M45 22l-9 16M45 38H27M30 47l-9-15M15 38l9-16M15 22h18'/%3E%3C/g%3E%3Cg transform='translate(60 60)'%3E%3Ccircle cx='30' cy='30' r='17'/%3E%3Cpath d='M30 13l9 15M45 22l-9 16M45 38H27M30 47l-9-15M15 38l9-16M15 22h18'/%3E%3C/g%3E%3C/svg%3E")}
+.rib{position:absolute;top:0;left:50%;width:64px;margin-left:-32px;background:linear-gradient(90deg,#b3150c,#ea2419 12%,#ff4a3d 45%,#ea2419 70%,#b3150c);z-index:0;box-shadow:0 0 14px #0b145a66}
+.rib::before{content:"";position:absolute;inset:0 7px;border-inline:2px solid #ffffff66}
+body>:not(.rib):not(.bar){position:relative;z-index:1}
+h1,h2,.big{font-family:Lalezar,Vazirmatn,sans-serif;font-weight:400}
+h1{font-size:clamp(62px,19.5vw,90px);line-height:.92;text-align:center;padding:4px 14px 0;text-shadow:0 3px 0 #1c2a9c}
+.shop{direction:ltr;text-decoration:none;font-weight:800;display:block;text-align:center;padding:16px 0 2px}
+.hero figure{margin:2px 0 0;padding:0 14px}.hero figure img{width:100%;filter:drop-shadow(0 26px 18px #0b145a99)}
+.now{position:relative;margin:2px 16px 0;background:#fff;color:#141a4a;border-radius:20px;padding:26px 16px 16px;display:grid;gap:12px;box-shadow:0 18px 34px #0b145a66}
+.now p{font-weight:600;line-height:1.5}.now div{display:flex;justify-content:space-between;align-items:center;gap:12px}
+.now strong{flex:none;font:400 38px/1 Lalezar,Vazirmatn,sans-serif;white-space:nowrap}
+.now button{height:58px;padding:0 26px;border-radius:14px;background:var(--rd);color:#fff;font-weight:800;font-size:19px}
+h2{font-size:clamp(46px,13.6vw,60px);line-height:.98;text-align:center;text-shadow:0 3px 0 #1c2a9c}
+.in{padding:78px 0 0}
+.it{display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:0 18px;padding:14px 18px 0}
+.it+.it{margin-top:-14px}
+.it img{width:100%;filter:drop-shadow(0 18px 14px #0b145a99)}.it+.it img{order:-1}
+.it div{background:#fff;color:#141a4a;border-radius:18px;padding:16px;line-height:1.5;font-size:16px}
+.it b{display:block;font:400 31px/1.05 Lalezar,Vazirmatn,sans-serif;margin-bottom:4px}
+.who{padding:78px 20px 0}
+.who h2{margin-bottom:14px}.who li{font:400 clamp(38px,11.6vw,50px)/1.18 Lalezar,Vazirmatn,sans-serif;text-align:center;padding:9px 0 5px;text-shadow:0 2px 0 #1c2a9c}
+.who p{text-align:center;margin-top:18px;font-weight:600;background:#fff;color:#141a4a;border-radius:18px;padding:14px 18px;text-wrap:balance}
+.pk{padding:66px 16px 0}.cups{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:20px}
+.cups button{background:#fff;color:#141a4a;border-radius:22px;padding:18px 8px 12px;display:grid;justify-items:center;align-content:end;gap:8px;font:400 29px/1.2 Lalezar,Vazirmatn,sans-serif}
+.cups img{height:176px;width:auto;object-fit:contain}.cups span{direction:ltr;padding:2px 18px 0;border-radius:20px}
+.cups [aria-pressed=true]{box-shadow:0 0 0 6px var(--rd)}.cups [aria-pressed=true] span{background:var(--rd);color:#fff}
+.bow{display:block;width:min(86%,360px);margin:56px auto -34px;z-index:3!important;filter:drop-shadow(0 12px 10px #0b145a80)}
+.tag{margin:0 14px;background:#fff;color:#141a4a;border-radius:34px 34px 22px 22px;padding:74px 18px 26px;box-shadow:0 24px 50px #0b145a80;scroll-margin-top:-20px}
+.tag h2{text-shadow:none;margin-bottom:18px}
+footer{padding:26px 0 116px;text-align:center}footer .shop{display:inline-block;background:var(--bl);padding:6px 16px;border-radius:20px}
+.bar button{background:var(--rd);color:#fff;border-radius:16px;font-weight:800;box-shadow:0 10px 26px #0b145a99,0 0 0 2px #fff}
+</style></head><body><div class="rib"></div>
+<header class="hero"><a class="shop" target="_blank" rel="noopener" href="https://www.instagram.com/storeone.dz7">storeone.dz7</a><h1>أجمل كادو تقدر تهديه</h1>
+<figure><img src="img/set_cut.webp" alt="علبة The lens cup مع كأس على شكل عدسة والغطاء تاعو"></figure>
+<div class="now"><p>كأس إيزوتيرم على شكل عدسة كاميرا، يجي في علبتو.</p><div><strong data-price>2900 دج</strong><button data-buy>اهديه الآن</button></div></div></header>
+<section class="in"><h2>حلّ العلبة، تلقى</h2>
+<div class="it"><div><b>كأس إينوكس</b>من الداخل معدن، ومن برّا عدسة بكل التفاصيل.</div><img src="img/cupsdm.webp" alt="الكأس مفتوح"></div>
+<div class="it"><div><b>غطاء عدسة</b>يعكس الضوء كي عدسة حقيقية.</div><img src="img/disc.webp" alt="الغطاء على شكل زجاجة عدسة"></div></section>
+<section class="who"><h2>لمن؟</h2><ul><li>للي يصور الأعراس</li><li>للي يدير ڤلوڤات</li><li>للي يبدا نهارو بقهوة</li></ul><p>قريب 2000 إعجاب و1000 مشاركة على الإعلان تاعو في إنستغرام.</p></section>
+<section class="pk"><h2>اختار الهدية</h2><div class="cups"><button data-model="24-105" aria-pressed="true"><img src="img/cup24.webp" alt="موديل 24-105"><span>24-105</span></button><button data-model="SDM" aria-pressed="false"><img src="img/cupsdm.webp" alt="موديل SDM"><span>SDM</span></button></div></section>
+<svg class="bow" viewBox="0 0 360 190" aria-hidden="true"><defs><linearGradient id="r" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ff5a4d"/><stop offset="1" stop-color="#d01a10"/></linearGradient></defs>
+<path d="M168 104C120 130 92 150 66 188L104 176L118 190C136 158 160 134 184 116Z" fill="#c4170d"/><path d="M192 104C240 130 268 150 294 188L256 176L242 190C224 158 200 134 176 116Z" fill="#c4170d"/>
+<path d="M172 92C130 20 62-6 26 20C-6 46 10 116 48 130C92 144 144 116 172 92Z" fill="url(#r)"/><path d="M188 92C230 20 298-6 334 20C366 46 350 116 312 130C268 144 216 116 188 92Z" fill="url(#r)"/>
+<path d="M168 92C130 52 84 38 58 54C38 68 48 98 72 102C108 106 142 100 168 92Z" fill="#9c0f07"/><path d="M192 92C230 52 276 38 302 54C322 68 312 98 288 102C252 106 218 100 192 92Z" fill="#9c0f07"/>
+<rect x="148" y="62" width="64" height="62" rx="18" fill="#ff4a3d"/><path d="M164 66c-5 18-5 36 0 54M196 66c5 18 5 36 0 54" stroke="#b3150c" stroke-width="3" fill="none"/></svg>
+<section class="tag" id="order"><h2>بطاقة الهدية</h2><div id="order-form"></div></section>
+<footer><a class="shop" target="_blank" rel="noopener" href="https://www.instagram.com/storeone.dz7">storeone.dz7</a></footer>
+<div class="bar"><button data-buy><span>اطلب الآن</span><span data-price>2900 دج</span></button></div>
+<script src="shop.js"></script><script>{const b=document.querySelector('.rib'),t=document.querySelector('.bow'),d=()=>b.style.height=t.getBoundingClientRect().top-document.body.getBoundingClientRect().top+80+'px';d();const ro=new ResizeObserver(d);ro.observe(document.body)}</script></body></html>

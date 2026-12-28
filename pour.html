@@ -1,0 +1,63 @@
+<!DOCTYPE html><html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="robots" content="noindex"><meta name="viewport" content="width=device-width,initial-scale=1"><title>كأس العدسة</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Zain:wght@400;700;800;900&display=swap"><link rel="stylesheet" href="shop.css">
+<style>
+/* White page, one line of coffee from the first cup to the last */
+:root{color-scheme:light;--ink:#2a1108;--cof:#4a1f0e;--y:#f5e51b;--f-ink:var(--ink);--f-field:#fff;--f-line:#b9a59b;--f-accent:var(--ink);--f-on:#fff;--f-err:#b3170c;--f-r:16px;--g:58px}
+html{background:#fff}body{background:#fff;color:var(--ink);font-family:Zain,Tahoma,sans-serif;font-size:19px;line-height:1.5}
+#flow{position:absolute;inset:0;width:100%;pointer-events:none;z-index:0}
+body>:not(#flow):not(#pourin):not(.bar){position:relative;z-index:1}
+.hero{padding:18px 0 0}
+.shop{direction:ltr;font-weight:800;text-decoration:none;font-size:18px;display:block;text-align:right;padding-inline:22px}
+h1{font-size:clamp(46px,14vw,62px);font-weight:900;line-height:.98;padding:18px 22px 0}
+.hero p{padding:12px 22px 0;max-width:20em}
+.hero figure{direction:ltr;display:flex;justify-content:flex-end;margin-top:-18px}
+.hero figure img{margin:0;width:96%}
+.buy{display:flex;align-items:center;justify-content:space-between;gap:12px;margin:-18px 22px 0;padding:9px 24px 9px 9px;border-radius:40px;background:#fff;box-shadow:0 14px 40px #2a110826,0 0 0 1.5px #2a110814}
+.buy strong{flex:none;font-size:28px;font-weight:900;white-space:nowrap}
+.buy button{height:56px;padding:0 28px;border-radius:30px;background:var(--y);font-weight:800;font-size:21px}
+section{padding-top:112px}
+.R .t{padding:0 var(--g) 0 22px}.L .t{padding:0 22px 0 var(--g)}
+h2{font-size:clamp(38px,11vw,48px);font-weight:900;line-height:1}
+.t p{margin-top:10px}
+.ph{margin-top:26px}.ph img{width:100%;object-fit:cover;aspect-ratio:1/1.04}
+.R .ph{margin-right:22px}.R .ph img{border-radius:0 120px 120px 0}.L .ph{margin-left:22px}.L .ph img{border-radius:120px 0 0 120px}
+.cups{display:grid;grid-template-columns:1fr 1fr;gap:12px;padding:26px 22px 0}
+.cups button{background:#f1f0ef;border-radius:28px;padding:20px 10px 16px;display:grid;justify-items:center;align-content:end;gap:12px;font-weight:800;font-size:22px}
+.cups img{height:178px;width:auto;object-fit:contain}.cups span{direction:ltr}
+.cups [aria-pressed=true]{background:var(--y)}
+ol{display:grid;gap:26px;padding:26px var(--g) 0 22px;counter-reset:n}
+ol li{position:relative}ol b{display:block;font-size:27px;font-weight:900;line-height:1.1}
+ol li::before{content:"";position:absolute;right:calc(var(--g)*-1 + 14px);top:2px;width:30px;height:30px;border-radius:50%;background:var(--y);border:7px solid var(--cof)}
+.last{padding-top:170px;scroll-margin-top:-110px}
+.fill{position:relative;width:70%;margin:26px auto 0}.fill svg{position:absolute;left:0;top:-34%;width:100%;height:134%;overflow:visible}
+.last h2{text-align:center;padding:26px 22px 0}#pourin{position:absolute;top:0;left:0;width:100%;pointer-events:none;z-index:2!important}
+#order-form{margin:34px 14px 0;padding:0 8px}
+.models label{background:#f1f0ef;border-color:transparent}.send{border-radius:30px}
+footer{padding:44px 22px 120px;text-align:center}footer .shop{text-align:center}
+.bar button{background:var(--y);border-radius:30px;box-shadow:0 10px 30px #2a110840;font-weight:800;font-size:21px}
+</style></head><body><svg id="flow" aria-hidden="true"></svg>
+<header class="hero" data-x="center"><a class="shop" target="_blank" rel="noopener" href="https://www.instagram.com/storeone.dz7">storeone.dz7</a>
+<h1>قهوتك الصباحية بطعم الإبداع</h1><p>كأس إيزوتيرم على شكل عدسة كاميرا.</p>
+<figure id="from"><img src="img/pour_cut.webp" alt="القهوة تتصب في كأس على شكل عدسة كاميرا"></figure>
+<div class="buy"><strong data-price>2900 دج</strong><button data-buy>اطلبه الآن</button></div></header>
+<section class="R" data-side="R"><div class="t"><h2>من الداخل إينوكس</h2><p>تنحي الغطاء، تلقى كأس معدن. ومن برّا تبقى عدسة.</p></div><div class="ph"><img src="img/lid.webp" alt="الكأس مفتوح ويبان الإينوكس من الداخل"></div></section>
+<section class="L" data-side="L"><div class="t"><h2>من الفوق عدسة</h2><p>الغطاء تاعو عدسة. كي تبلعو، حتى واحد ما يعرف بلي فيه قهوة.</p></div><div class="ph"><img src="img/closed.webp" alt="الكأس مغلق بغطاء على شكل عدسة"></div></section>
+<section data-side="X"><div class="t" style="padding:0 22px"><h2>كاين زوج موديلات</h2></div><div class="cups">
+<button data-model="24-105" aria-pressed="true"><img src="img/cup24.webp" alt="موديل 24-105"><span>24-105</span></button><button data-model="SDM" aria-pressed="false"><img src="img/cupsdm.webp" alt="موديل SDM"><span>SDM</span></button></div></section>
+<section class="R" data-side="R"><div class="t"><h2>كيفاش تطلب</h2></div><ol><li><b>عمّر الطلب</b>الاسم، الهاتف والولاية.</li><li><b>نعيطولك</b>باش نأكدو معاك الطلب.</li><li><b>تخلص كي يوصلك</b>تشوفو قدامك، ومن بعد تخلص.</li></ol></section>
+<section class="last" id="order"><div class="fill" id="to"><img src="img/cup24.webp" alt="كأس العدسة معمر بالقهوة"><svg viewBox="0 0 751 1306" preserveAspectRatio="none" aria-hidden="true"><defs><radialGradient id="h" cy=".35"><stop offset="0" stop-color="#6d3216"/><stop offset="1" stop-color="#2c1006"/></radialGradient></defs><ellipse cx="373" cy="606" rx="297" ry="124" fill="url(#h)"/><ellipse cx="373" cy="622" rx="104" ry="36" fill="none" stroke="#a8663f" stroke-width="5"/><ellipse cx="373" cy="622" rx="62" ry="20" fill="none" stroke="#c58a62" stroke-width="5"/></svg></div><h2>دورك تعمّر الكأس</h2><div id="order-form"></div></section>
+<footer><a class="shop" target="_blank" rel="noopener" href="https://www.instagram.com/storeone.dz7">storeone.dz7</a></footer>
+<svg id="pourin" aria-hidden="true"></svg><div class="bar"><button data-buy><span>اطلب الآن</span><span data-price>2900 دج</span></button></div>
+<script src="shop.js"></script><script>{
+const f=document.getElementById('flow'),e2=document.getElementById('pourin'),pipe=d=>`<g fill="none" stroke-linecap="butt"><path d="${d}" stroke="#3a180a" stroke-width="22"/><path d="${d}" stroke="#5d2812" stroke-width="13"/><path d="${d}" stroke="#a05c36" stroke-width="3" transform="translate(-4 0)"/></g>`;
+function draw(){const W=document.body.clientWidth,o=document.body.getBoundingClientRect(),r=e=>{const b=e.getBoundingClientRect();return{t:b.top-o.top,b:b.bottom-o.top,l:b.left-o.left,w:b.width}};
+ const a=r(document.getElementById('from')),z=r(document.getElementById('to')),x={R:W-29,L:29,X:W*.5};
+ // stay in the free margin beside the text, cross over in the gaps between sections
+ let y0=a.t+(a.b-a.t)*.7,x0=a.l+a.w*.46,d=`M${x0} ${y0}`;
+ const go=(x1,y1,y2)=>{const m=(y1-y0)*.62;d+=` C${x0} ${y0+m} ${x1} ${y1-m} ${x1} ${y1} L${x1} ${y2}`;x0=x1;y0=y2};
+ for(const s of document.querySelectorAll('[data-side]')){const q=r(s),k=s.dataset.side;if(k==='X'){const c=r(s.querySelector('.cups'));go(W+34,q.t+70,c.b-60)}else{const p=s.querySelector('.ph'),e=p?r(p).t+60:q.b-20;go(x[k],q.t+108,e);if(p){y0=q.b-70}}}
+ const X=z.l+z.w*.498;go(X,z.t-40,Math.round(z.t)-20);
+ const H=document.body.scrollHeight;for(const v of [f,e2]){v.setAttribute('viewBox',`0 0 ${W} ${H}`);v.style.height=H+'px'}
+ f.innerHTML=pipe(d);e2.innerHTML=pipe(`M${X} ${Math.round(z.t)-24} V${z.t+z.w*.36}`)}
+draw();const ro=new ResizeObserver(draw);ro.observe(document.body);document.fonts.ready.then(draw);
+}</script></body></html>
