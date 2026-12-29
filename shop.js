@@ -1,7 +1,7 @@
 // ─── Edit these before going live ───────────────────────────────
 const SHOP = {
-  price: 2900,      // DA per cup
-  sample: true,     // true = says the cup price is a sample. Set false once it is real
+  price: 2500,      // DA per cup
+  sample: false,    // true = says the cup price is a sample. Set false once it is real
   endpoint: '',     // URL that receives each order as JSON (Google Apps Script, your store's API...)
   instagram: 'https://www.instagram.com/storeone.dz7'
 };

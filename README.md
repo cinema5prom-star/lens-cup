@@ -8,4 +8,4 @@ Four phone landing pages for a coffee cup shaped like a camera lens.
 - `sheet/orders-script.gs`: Google Apps Script that writes each order into a Google Sheet
 
 To connect orders, deploy the script as a web app and put its `/exec` link in `endpoint` in `shop.js`.
-Set `sample` to `false` once the prices are real.
+Set `sample` to `true` to show a "sample price" note under the form.
